@@ -11,5 +11,5 @@ Tên nhóm: VuongXuanDuong (cá nhân) · Lớp: L3A · Repo: K5-L3A-Track3-Day2
 ## VuongXuanDuong-2A202603703
 
 - Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
-- Đã làm gì: Chạy và đọc mask audit, train LoRA trên CPU (không có GPU CUDA), so sánh base (prompt tốt nhất) với adapted trên cùng dev task IDs kèm regression SQL, export GGUF và chạy lại dev slice. Viết REPORT và nhận xét mask audit.
+- Đã làm gì: Chạy và đọc mask audit, smoke train trên laptop CPU, train LoRA thật trên Colab T4, so sánh base (prompt tốt nhất) với adapted trên cùng dev task IDs kèm regression SQL, export GGUF và chạy lại dev slice. Viết REPORT và nhận xét mask audit.
 - Đóng góp: 100%
